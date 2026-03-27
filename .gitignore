@@ -1,0 +1,22 @@
+# Python environments
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDEs
+.idea/
+.vscode/
+
+# Project specifics
+runs/
+data/
+datasets/
+*.pt
+*.onnx
+*.engine
+yolov8n.pt
+
+# OS generated files
+.DS_Store
+Thumbs.db
